@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffron South - Premium South Indian Cuisine in Nashua, NH</title>
+    <meta name="description"
+        content="Experience authentic South Indian cuisine at Saffron South in Nashua, New Hampshire. From crispy Dosas to flavorful Idlis, we bring the best of the South to you. Order online with secure payments.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo brand">SAFFRON SOUTH</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#promotions">Celebrity Picks</a>
+                <a href="#contact">Find Us</a>
+            </div>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <span
+                    style="background: var(--gold); color: white; padding: 4px 12px; border-radius: 4px; font-size: 0.7rem; font-weight: 800; letter-spacing: 1px;">HALAL
+                    CERTIFIED</span>
+                <button class="btn btn-primary" id="open-cart">Order Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="assets/celebrity_promo_hero.png" alt="Celebrity Dining at Saffron South" class="hero-img">
+        <div class="container hero-content">
+            <span class="hero-label">AUTHENTIC & PREMIUM</span>
+            <h1>The Soul of <br><span style="color: var(--primary);">South India</span> <br>in Nashua.</h1>
+            <p>Experience a culinary journey through Tamil Nadu, Kerala, Karnataka, and Andhra Pradesh, curated with
+                heritage recipes and modern flair.</p>
+            <div style="display: flex; gap: 1.5rem;">
+                <a href="#menu" class="btn btn-primary">Explorer Menu</a>
+                <a href="#contact" class="btn btn-outline" style="border-color: white; color: white;">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Celebrity Promotions Track -->
+    <div class="celeb-banner">
+        <div class="celeb-track">
+            <span class="celeb-name">Deepika's Choice</span>
+            <span class="celeb-name">Ranbir's Curry Peak</span>
+            <span class="celeb-name">Priyanka's Spices</span>
+            <span class="celeb-name">Virat's Fuel</span>
+            <span class="celeb-name">Deepika's Choice</span>
+            <span class="celeb-name">Ranbir's Curry Peak</span>
+            <span class="celeb-name">Priyanka's Spices</span>
+            <span class="celeb-name">Virat's Fuel</span>
+        </div>
+    </div>
+
+    <!-- Cuisine Highlight -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 3rem; margin-bottom: 1rem;">Our Signature Cuisine</h2>
+                <p style="max-width: 700px; margin: 0 auto; color: #665544;">Crafted by Michelin-inspired chefs using
+                    traditional stones for grinding and slow-cooking techniques passed down through generations.</p>
+            </div>
+
+            <div class="categories"
+                style="grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; margin-bottom: 6rem;">
+                <div>
+                    <img src="assets/family_dining.png" alt="Happy Family Dining" class="category-img"
+                        style="height: 500px; border-radius: 30px; box-shadow: var(--shadow);">
+                </div>
+                <div>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; color: var(--primary);">A Family Tradition</h2>
+                    <p style="font-size: 1.1rem; color: #555; margin-bottom: 2rem;">Saffron South is more than just a
+                        restaurant; it's a testament to three generations of culinary heritage. Our recipes are family
+                        secrets, carefully preserved and shared with your family. We take pride in sourcing only the
+                        finest ingredients to ensure every meal feels like a homecoming.</p>
+                    <span
+                        style="color: var(--gold); font-weight: 700; display: flex; align-items: center; gap: 0.5rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12,2L4.5,20.29L5.21,21L12,18L18.79,21L19.5,20.29L12,2Z" />
+                        </svg>
+                        100% Halal Certified Kitchen
+                    </span>
+                </div>
+            </div>
+
+            <div class="categories">
+                <div class="category-card">
+                    <img src="assets/signature_masala_dosa.png" alt="Butter Masala Dosa" class="category-img">
+                    <div class="category-info">
+                        <h3>Hand-Cast Dosas</h3>
+                        <p>Crispy, golden crepes made from fermented rice and lentil batter, served with 3 types of
+                            chutneys.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop"
+                        alt="Traditional Veggie Thali" class="category-img">
+                    <div class="category-info">
+                        <h3>Heritage Thalis</h3>
+                        <p>A balanced feast of seasons, featuring sambar, rasam, and locally sourced vegetable curries.
+                        </p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1974&auto=format&fit=crop"
+                        alt="South Indian Biryani" class="category-img">
+                    <div class="category-info">
+                        <h3>Slow-Cooked Biryani</h3>
+                        <p>Aromatic Seeraga Samba rice cooked with hand-picked spices and tender, marinated protein.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Menu -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <span style="color: var(--primary); font-weight: 700;">DAILY FRESH</span>
+                <h2 style="font-size: 3rem;">The Menu</h2>
+            </div>
+
+            <div class="menu-filter">
+                <button class="filter-btn active">All Items</button>
+                <button class="filter-btn">Dosas</button>
+                <button class="filter-btn">Main Course</button>
+                <button class="filter-btn">Sides</button>
+                <button class="filter-btn">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Dosas -->
+                <div class="menu-col">
+                    <h3 style="margin-bottom: 2rem; color: var(--primary);">Legendary Dosas</h3>
+                    <div class="menu-item" data-category="Dosas">
+                        <div class="item-left">
+                            <h4>Classic Ghee Roast</h4>
+                            <p>Paper-thin, clarified butter roasted.</p>
+                        </div>
+                        <div class="item-price">$12.95</div>
+                    </div>
+                    <div class="menu-item" data-category="Dosas">
+                        <div class="item-left">
+                            <h4>Mysore Masala Dosa</h4>
+                            <p>Spicy red chutney & potato masala.</p>
+                        </div>
+                        <div class="item-price">$14.50</div>
+                    </div>
+                    <div class="menu-item" data-category="Dosas">
+                        <div class="item-left">
+                            <h4>Cheese & Chili Dosa</h4>
+                            <p>A modern twist on a classic favorite.</p>
+                        </div>
+                        <div class="item-price">$15.25</div>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-col">
+                    <h3 style="margin-bottom: 2rem; color: var(--primary);">Main Course</h3>
+                    <div class="menu-item" data-category="Main Course">
+                        <div class="item-left">
+                            <h4>Ambur Biryani</h4>
+                            <p>Traditional Seeraga Samba rice biryani from the royal kitchens of Arcot.</p>
+                        </div>
+                        <div class="item-price">$21.50</div>
+                    </div>
+                    <div class="menu-item" data-category="Main Course">
+                        <div class="item-left">
+                            <h4>Malabar Fish Curry</h4>
+                            <p>Coconut milk, tamarind, and king fish.</p>
+                        </div>
+                        <div class="item-price">$22.00</div>
+                    </div>
+                    <div class="menu-item" data-category="Main Course">
+                        <div class="item-left">
+                            <h4>Chettinad Chicken</h4>
+                            <p>Fiery peppercorn and 23-spice blend.</p>
+                        </div>
+                        <div class="item-price">$19.95</div>
+                    </div>
+                    <div class="menu-item" data-category="Main Course">
+                        <div class="item-left">
+                            <h4>Spinach Paneer Tikka</h4>
+                            <p>Market rate fresh greens and soft cottage cheese.</p>
+                        </div>
+                        <div class="item-price">Market Price</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <p style="font-style: italic; color: #888;">* Market rates applied to seasonal ingredients. Consuming
+                    raw or undercooked meats may increase risk of foodborne illness.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section id="promotions" class="section-padding">
+        <div class="container">
+            <div class="promo-slider">
+                <div class="promo-slide">
+                    <img src="assets/celebrity_promo_hero.png" alt="Celebrity Promotion">
+                    <div class="promo-text">
+                        <span style="color: var(--accent); font-weight: 700;">MONTHLY SPECIAL</span>
+                        <h2 style="font-size: 3.5rem; color: white; margin: 1rem 0;">The Padukone Platter</h2>
+                        <p style="color: rgba(255,255,255,0.9); margin-bottom: 2rem;">"The taste of Bangalore, right
+                            here in Nashua. My absolute favorite weekend meal." - Guest Star</p>
+                        <a href="#menu" class="btn btn-primary">Try It Today</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section id="contact" class="section-padding" style="background-color: var(--secondary); color: white;">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem;">
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Visit Us</h2>
+                <div style="margin-bottom: 2rem;">
+                    <p style="color: var(--primary); font-weight: 700;">LOCATION</p>
+                    <p>123 Main Street<br>Nashua, NH 03060</p>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <p style="color: var(--primary); font-weight: 700;">HOURS</p>
+                    <p>Mon - Thu: 11:30 AM - 9:30 PM</p>
+                    <p>Fri - Sun: 11:00 AM - 10:30 PM</p>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <p style="color: var(--primary); font-weight: 700;">CONTACT</p>
+                    <p>(603) 555-0123</p>
+                    <p>hello@saffronsouth.com</p>
+                </div>
+            </div>
+            <div style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 3rem;">
+                <h3 style="margin-bottom: 1.5rem;">Reservation / Inquiry</h3>
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name"
+                        style="width: 100%; padding: 1rem; margin-bottom: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: white;">
+                    <input type="email" placeholder="Email Address"
+                        style="width: 100%; padding: 1rem; margin-bottom: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: white;">
+                    <textarea placeholder="Message or Party Size"
+                        style="width: 100%; padding: 1rem; height: 120px; margin-bottom: 1.5rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: white;"></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div id="cart" class="cart-drawer">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h2>Your Order</h2>
+            <button id="close-cart"
+                style="background: none; border: none; font-size: 1.5rem; cursor: pointer;">&times;</button>
+        </div>
+        <div id="cart-items" style="margin-bottom: 2rem;">
+            <p style="color: #888; text-align: center;">Your cart is currently empty.</p>
+        </div>
+        <div style="border-top: 1px solid #eee; padding-top: 2rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 1.5rem;">
+                <h3>Total</h3>
+                <h3 id="cart-total">$0.00</h3>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;" id="checkout-btn">Proceed to Payment</button>
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.8rem; color: #888;">Secure payments via Stripe
+                & CurryPay</p>
+        </div>
+    </div>
+
+    <footer style="background: #1a0f0a; color: rgba(255,255,255,0.4); text-align: center; padding: 40px 0;">
+        <p>&copy; 2026 Saffron South Restaurant Group. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
